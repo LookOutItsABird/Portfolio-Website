@@ -1,4 +1,18 @@
 # Portfolio-Website
+
+Built with Next.js, React, TypeScript and Tailwind CSS. It's exported as a static site and
+published to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
+
+## Running it on your computer
+- `npm install` (first time only)
+- `npm run dev`, then open http://localhost:3000
+
+## Editing the content
+- Name, bio, photo and LinkedIn/email/GitHub links: `src/content/profile.ts`
+- Sections, projects and project write-ups: `src/content/sections.ts`
+- Pictures go in `public/images/` and are written as `"/images/your-file.jpg"`
+- Resumes: replace `public/resumes/hardware.pdf`, `software.pdf` or `combined.pdf` (keep the names)
+- Layout and styling (Tailwind classes): `src/components/` and `src/app/`
 ## Adding the Repository onto your Computer
 - In terminal, navigate to whichever folder you want to add repository to
 - git clone https://github.com/LookoutItsABird/eecs106a-final-project.git
