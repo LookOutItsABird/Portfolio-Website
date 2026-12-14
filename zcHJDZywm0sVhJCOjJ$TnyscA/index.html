@@ -16,22 +16,69 @@
     </nav>
   </header>
   <main>
-    <h1>Combined Projects</h1>
-    <p class="lede">Projects where hardware and software meet.</p>
-    <div class="grid">
-      <!-- Copy this card for each project -->
-      <div class="card combined">
-        <h3>Project Title</h3>
-        <p>A short description of what the project is and what you did.</p>
-        <div class="tags"><span>Tag</span><span>Tag</span></div>
+    <!-- Your photo, name, bio and links are filled in from assets/profile.js -->
+    <section data-profile class="profile"></section>
+
+    <h2 class="section-title">Combined Projects</h2>
+    <!-- Copy an <article class="project"> block for each project -->
+    <article class="project">
+      <!-- To use a real picture, put it in this folder's "images" folder and replace the next line with:
+           <img class="media" src="images/your-picture.jpg" alt="Describe the picture"> -->
+      <div class="media placeholder">Image of whatever work I did</div>
+      <div>
+        <h2>Project Name 1</h2>
+        <p class="desc">Very Brief Description. <em>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</em></p>
+        <ul class="categories">
+          <li>Category 1</li>
+          <li>Category 2</li>
+          <li>Category 3</li>
+        </ul>
       </div>
-      <div class="card combined">
-        <h3>Project Title</h3>
-        <p>A short description of what the project is and what you did.</p>
-        <div class="tags"><span>Tag</span><span>Tag</span></div>
+    </article>
+    <article class="project">
+      <!-- To use a real picture, put it in this folder's "images" folder and replace the next line with:
+           <img class="media" src="images/your-picture.jpg" alt="Describe the picture"> -->
+      <div class="media placeholder">Image of whatever work I did</div>
+      <div>
+        <h2>Project Name 2</h2>
+        <p class="desc">Very Brief Description. <em>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</em></p>
+        <ul class="categories">
+          <li>Category 1</li>
+          <li>Category 2</li>
+          <li>Category 3</li>
+        </ul>
       </div>
-    </div>
+    </article>
+    <article class="project">
+      <!-- To use a real picture, put it in this folder's "images" folder and replace the next line with:
+           <img class="media" src="images/your-picture.jpg" alt="Describe the picture"> -->
+      <div class="media placeholder">Image of whatever work I did</div>
+      <div>
+        <h2>Project Name 3</h2>
+        <p class="desc">Very Brief Description. <em>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</em></p>
+        <ul class="categories">
+          <li>Category 1</li>
+          <li>Category 2</li>
+          <li>Category 3</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- ===== RESUME =====
+         To update: replace the file "resume.pdf" in this folder with your own PDF
+         (keep the name resume.pdf), then commit and push. -->
+    <section class="resume" id="resume">
+      <h2 class="section-title">Resume</h2>
+      <div class="actions">
+        <a class="btn primary" href="resume.pdf" download>Download PDF</a>
+        <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
+      </div>
+      <object data="resume.pdf" type="application/pdf" aria-label="Resume">
+        <div class="fallback">Your browser can't show the PDF here. <a href="resume.pdf">Open the resume</a> instead.</div>
+      </object>
+    </section>
   </main>
-  <footer>&copy; 2026</footer>
+  <footer data-year-name></footer>
+  <script src="../assets/profile.js"></script>
 </body>
 </html>
