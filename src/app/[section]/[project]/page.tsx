@@ -54,6 +54,26 @@ export default async function ProjectPage({ params }: Props) {
           </section>
         ) : null,
       )}
+      {project.gallery?.length ? (
+        <section>
+          <h2 className="mt-9 mb-4 text-xl font-semibold">Gallery</h2>
+          <div className="grid gap-6 sm:grid-cols-2">
+            {project.gallery.map(({ src, caption }) => (
+              <figure key={src}>
+                <a href={asset(src)} target="_blank" rel="noopener noreferrer">
+                  <img
+                    src={asset(src)}
+                    alt={caption ?? project.name}
+                    loading="lazy"
+                    className="w-full border border-line bg-placeholder transition-opacity hover:opacity-85"
+                  />
+                </a>
+                {caption ? <figcaption className="mt-2 text-sm text-muted">{caption}</figcaption> : null}
+              </figure>
+            ))}
+          </div>
+        </section>
+      ) : null}
     </article>
   );
 }
