@@ -34,3 +34,9 @@ published to GitHub Pages by `.github/workflows/deploy.yml` on every push to `ma
 - git add .
 - git commit -m "describe changes here"
 - git push
+
+## Section	Link
+Hardware	https://lookoutitsabird.github.io/Portfolio-Website/hq,Mz9Pd_I!Q6!p1N5T2zICsF/
+Software	https://lookoutitsabird.github.io/Portfolio-Website/MLLjt43dAbCFqjg1DlLwD@+t5/
+Combined	https://lookoutitsabird.github.io/Portfolio-Website/zcHJDZywm0sVhJCOjJ$TnyscA/
+
