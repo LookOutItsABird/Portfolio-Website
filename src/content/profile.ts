@@ -3,16 +3,16 @@
  * Leave a link as "" to hide its icon.
  */
 export const profile = {
-  name: "Full Name",
+  name: "Akira Murata",
   bio:
-    "Brief Description. Lorem ipsum dolor sit amet, consectetur adipiscing elit. " +
-    "Sed ac lorem at odio dictum semper. Nulla fermentum consequat nulla, a commodo " +
-    "justo elementum vitae. Sed sodales auctor nisl cursus sagittis.",
+    "Welcome! I'm a third-year mechanical engineering student at UC Berkeley " +
+    "interested in robotics and BCIs. I was previously mechanical engineering lead " +
+    "for Space Technologies At Cal, where I led the design of a microgravity research payload.",
 
   /** Put your headshot in public/images/ and write e.g. "/images/face.jpg". "" shows a grey placeholder. */
-  photo: "",
+  photo: "/images/imagesface.jpg",
 
-  linkedin: "https://www.linkedin.com/in/your-handle",
-  email: "you@example.com",
+  linkedin: "https://www.linkedin.com/in/akira-murata",
+  email: "akira_murata@berkeley.edu",
   github: "https://github.com/LookOutItsABird",
 };
